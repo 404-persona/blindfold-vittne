@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "snapshot",
+    "version": 1,
+    "sha256": "9c098196cf96924dcf70880ce85677851b182ff7fe8bc10294c427adcbfeacc0"
+  },
+  {
+    "kind": "pir-header",
+    "version": 1,
+    "sha256": "5c5801590c7603327eb872632809848f6192e521cdc5d4cc9b6d8894d4c74b48"
+  },
+  {
+    "kind": "snapshot",
+    "version": 2,
+    "sha256": "729dcd1d884569a0dfe4cbe385ea5610c4215c85cfa1d515a0a0fae8c4a343f0"
+  },
+  {
+    "kind": "delta",
+    "version": 2,
+    "sha256": "0919dc24c06011f41070633bfdca01c4b27cffa39743ff169f8840cf38ffcf03"
+  },
+  {
+    "kind": "pir-header",
+    "version": 2,
+    "sha256": "3f413a503863a9103a4a994008382c8a6f91d59e06e329fc407a8d80e739e201"
+  }
+]
