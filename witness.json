@@ -308,5 +308,20 @@
     "kind": "pir-header",
     "version": 21,
     "sha256": "6534159c4405fea18928f5b532079ac3743be3838718cced5223de4c71300ebc"
+  },
+  {
+    "kind": "snapshot",
+    "version": 22,
+    "sha256": "31270f3b23215aa573679110a73987493c7f7e87af72a7478edd62d874bdfa0e"
+  },
+  {
+    "kind": "delta",
+    "version": 22,
+    "sha256": "719d3235f65b63ef561c3e476953561188455a70a80e8a448c58c034ea6cd37b"
+  },
+  {
+    "kind": "pir-header",
+    "version": 22,
+    "sha256": "b37c321296879157f50caf1aca648f15a8689d6fc98df9b981b666a496fae507"
   }
 ]
